@@ -1,0 +1,20 @@
+# Virtuelle Umgebung
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code Einstellungen (optional)
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Unterstützungsdateien
+git-cheat-sheet-education.pdf
+
+# konkrete Transaktionshistorien
+daten/
+test/
